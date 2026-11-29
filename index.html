@@ -409,7 +409,19 @@ async function recordVoice() {
       });
 
       voiceChunks = [];
-      mediaRecorder = new MediaRecorder(stream);
+      let preferredType = "";
+
+if (typeof MediaRecorder.isTypeSupported === "function") {
+    if (MediaRecorder.isTypeSupported("audio/mp4")) {
+        preferredType = "audio/mp4";
+    } else if (MediaRecorder.isTypeSupported("audio/webm;codecs=opus")) {
+        preferredType = "audio/webm;codecs=opus";
+    }
+}
+
+mediaRecorder = preferredType
+    ? new MediaRecorder(stream, { mimeType: preferredType })
+    : new MediaRecorder(stream);
 
       mediaRecorder.ondataavailable = event => {
         if(event.data.size > 0) {
