@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOA - 우리의 기억</title>
+
+<style>
+• {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #faf7f2;
+  color: #403b36;
+  font-family: -apple-system, BlinkMacSystemFont,
+  "Noto Sans KR", sans-serif;
+}
+
+header {
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  letter-spacing: 4px;
+}
+
+nav a {
+  color: #766d63;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 13px;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px 75px;
+  background: #eee6dc;
+}
+
+.hero small {
+  letter-spacing: 4px;
+  color: #a18b78;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: 43px;
+  font-weight: 400;
+  line-height: 1.35;
+  margin: 25px 0;
+}
+
+.hero p {
+  color: #81766b;
+  line-height: 1.9;
+}
+
+.button {
+  display: inline-block;
+  background: #78695b;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+section {
+  padding: 65px 20px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.section-title p {
+  color: #94887c;
+  font-size: 14px;
+}
+
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 25px rgba(0,0,0,.035);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  border: 1px solid #e8e0d7;
+  border-radius: 10px;
+  background: #fdfcf9;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.upload {
+  display: block;
+  padding: 17px;
+  background: #f5f0e9;
+  border-radius: 12px;
+  margin: 15px 0;
+  cursor: pointer;
+  text-align: center;
+  color: #78695b;
+}
+
+.upload input {
+  display: none;
+}
+
+.preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.preview img {
+  width: 95px;
+  height: 95px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+button {
+  font-family: inherit;
+}
+
+.full-button {
+  width: 100%;
+  padding: 17px;
+  background: #78695b;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.plans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.plan {
+  background: white;
+  border: 1px solid #e8e0d7;
+  padding: 22px 10px;
+  text-align: center;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.plan.selected {
+  border: 2px solid #887260;
+  background: #f5efe7;
+}
+
+.plan h3 {
+  font-size: 16px;
+}
+
+.price {
+  font-size: 23px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.plan p {
+  font-size: 12px;
+  color: #95897d;
+}
+
+#memories {
+  margin-top: 30px;
+}
+
+.memory-item {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  background: #eee6dc;
+  color: #8c8074;
+  font-size: 12px;
+}
+
+@media(max-width:600px) {
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .plans {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">MOA.</div>
+  <nav>
+    <a href="#create">기억 만들기</a>
+    <a href="#plans">이용권</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <small>COLLECT YOUR MOMENTS</small>
+  <h1>소중한 순간을<br>오래도록 간직하세요.</h1>
+  <p>
+    사진과 음악, 목소리로 기록하는<br>
+    나만의 특별한 기억 보관함.
+  </p>
+  <a href="#create">
+    <button class="button">기억 만들기 →</button>
+  </a>
+</div>
+
+<section id="create">
+
+  <div class="section-title">
+    <h2>Your Memories</h2>
+    <p>당신의 소중한 이야기를 남겨보세요.</p>
+  </div>
+
+  <div class="card">
+
+    <h3>01. 기억의 제목</h3>
+
+    <input id="title"
+    placeholder="예: 우리가 처음 만난 날">
+
+    <h3>02. 사진 남기기</h3>
+
+    <label class="upload">
+      📷 사진 선택하기
+      <input type="file" id="photos"
+      accept="image/*" multiple>
+    </label>
+
+    <div class="preview" id="photoPreview"></div>
+
+    <h3>03. 음악 남기기</h3>
+
+    <label class="upload">
+      🎵 음악 파일 선택하기
+      <input type="file" id="music"
+      accept="audio/*">
+    </label>
+
+    <div id="musicPreview"></div>
+
+    <h3>04. 음성 메시지</h3>
+
+    <button class="full-button"
+    id="recordButton" onclick="recordVoice()">
+      🎙 녹음 시작하기
+    </button>
+
+    <p id="recordStatus"
+    style="text-align:center;color:#94887c">
+      목소리로 마음을 전해보세요.
+    </p>
+
+    <div id="voicePreview"></div>
+
+    <h3>05. 마음을 담은 메시지</h3>
+
+    <textarea id="message"
+    placeholder="오늘의 기억과 마음을 자유롭게 적어주세요."></textarea>
+
+    <button class="full-button"
+    onclick="saveMemory()">
+      나의 기억 저장하기
+    </button>
+
+  </div>
+
+  <div id="memories"></div>
+
+</section>
+
+<section id="plans">
+
+  <div class="section-title">
+    <h2>Membership</h2>
+    <p>원하는 기간만큼 기억을 간직하세요.</p>
+  </div>
+
+  <div class="plans">
+
+    <div class="plan selected"
+    onclick="selectPlan(this,'1일권')">
+      <h3>1일 이용권</h3>
+      <div class="price">1,900원</div>
+      <p>하루 동안 이용</p>
+    </div>
+
+    <div class="plan"
+    onclick="selectPlan(this,'1주일권')">
+      <h3>1주일 이용권</h3>
+      <div class="price">5,900원</div>
+      <p>7일 동안 이용</p>
+    </div>
+
+    <div class="plan"
+    onclick="selectPlan(this,'1개월권')">
+      <h3>1개월 이용권</h3>
+      <div class="price">12,900원</div>
+      <p>30일 동안 이용</p>
+    </div>
+
+  </div>
+
+  <button class="full-button"
+  style="margin-top:20px"
+  onclick="buyPlan()">
+    이용권 선택하기
+  </button>
+
+  <p id="planMessage"
+  style="text-align:center;color:#94887c">
+    선택한 이용권: 1일권
+  </p>
+
+</section>
+
+<footer>
+  <div class="logo">MOA.</div>
+  <p>Every moment deserves to be remembered.</p>
+  <p>© 2026 MOA. All rights reserved.</p>
+</footer>
+
+<script>
+
+let selectedPlan = "1일권";
+let voiceBlob = null;
+let mediaRecorder = null;
+let voiceChunks = [];
+
+document.getElementById("photos").onchange = function() {
+  const preview = document.getElementById("photoPreview");
+  preview.innerHTML = "";
+
+  Array.from(this.files).forEach(file => {
+    const img = document.createElement("img");
+    img.src = URL.createObjectURL(file);
+    preview.appendChild(img);
+  });
+};
+
+document.getElementById("music").onchange = function() {
+  const preview = document.getElementById("musicPreview");
+  preview.innerHTML = "";
+
+  if(this.files[0]) {
+    const audio = document.createElement("audio");
+    audio.controls = true;
+    audio.src = URL.createObjectURL(this.files[0]);
+    audio.style.width = "100%";
+    preview.appendChild(audio);
+  }
+};
+
+async function recordVoice() {
+
+  const button = document.getElementById("recordButton");
+  const status = document.getElementById("recordStatus");
+
+  if(!mediaRecorder || mediaRecorder.state === "inactive") {
+
+    try {
+
+      const stream = await navigator.mediaDevices.getUserMedia({
+        audio: true
+      });
+
+      voiceChunks = [];
+      mediaRecorder = new MediaRecorder(stream);
+
+      mediaRecorder.ondataavailable = event => {
+        if(event.data.size > 0) {
+          voiceChunks.push(event.data);
+        }
+      };
+
+      mediaRecorder.onstop = () => {
+        voiceBlob = new Blob(voiceChunks, {
+          type: "audio/webm"
+        });
+
+        const audio = document.createElement("audio");
+        audio.controls = true;
+        audio.src = URL.createObjectURL(voiceBlob);
+        audio.style.width = "100%";
+
+        const preview = document.getElementById("voicePreview");
+        preview.innerHTML = "";
+        preview.appendChild(audio);
+
+        stream.getTracks().forEach(track => track.stop());
+      };
+
+      mediaRecorder.start();
+
+      button.innerText = "⏹ 녹음 종료하기";
+      status.innerText = "녹음 중입니다...";
+
+    } catch(error) {
+      alert("마이크 사용을 허용해주세요.");
+    }
+
+  } else {
+
+    mediaRecorder.stop();
+    button.innerText = "🎙 다시 녹음하기";
+    status.innerText = "녹음이 완료되었습니다.";
+
+  }
+}
+
+function saveMemory() {
+
+  const title = document.getElementById("title").value;
+  const message = document.getElementById("message").value;
+
+  if(!title) {
+    alert("기억의 제목을 입력해주세요.");
+    return;
+  }
+
+  const item = document.createElement("div");
+  item.className = "memory-item";
+
+  const heading = document.createElement("h3");
+  heading.textContent = title;
+
+  const text = document.createElement("p");
+  text.textContent = message;
+
+  item.appendChild(heading);
+  item.appendChild(text);
+
+  document.getElementById("memories").prepend(item);
+
+  alert("소중한 기억이 화면에 추가되었습니다!");
+
+}
+
+function selectPlan(element, plan) {
+
+  document.querySelectorAll(".plan").forEach(p => {
+    p.classList.remove("selected");
+  });
+
+  element.classList.add("selected");
+  selectedPlan = plan;
+
+  document.getElementById("planMessage").innerText =
+  "선택한 이용권: " + plan;
+
+}
+
+function buyPlan() {
+
+  alert(
+    selectedPlan +
+    "을 선택하셨습니다. 결제 시스템은 추후 연결됩니다."
+  );
+
+}
+
+</script>
+
+</body>
+</html>
