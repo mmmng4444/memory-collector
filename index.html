@@ -419,7 +419,7 @@ async function recordVoice() {
 
       mediaRecorder.onstop = () => {
         voiceBlob = new Blob(voiceChunks, {
-          type: "audio/webm"
+          type: mediaRecorder.mimeType || "audio/mp4"
         });
 
         const audio = document.createElement("audio");
