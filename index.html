@@ -1063,6 +1063,19 @@ nav a {
     font-weight: 700;
     letter-spacing: -1px;
 }
+  /* 입력창 너비 및 넘침 수정 */
+.card,
+.card * {
+    box-sizing: border-box;
+}
+
+.card input:not([type="file"]),
+.card textarea {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    display: block;
+}
 </style>
   <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
 </head>
