@@ -445,7 +445,79 @@ button:hover {
     box-shadow: 0 3px 10px
     rgba(150, 180, 165, 0.12) !important;
 }
-</style>
+/* 1. 기억 만들기 버튼 - 연핑크 */
+.hero .button {
+    background: #F5C6D5 !important;
+    color: #704454 !important;
+    border: 1px solid #E9AFC0 !important;
+    border-radius: 20px !important;
+    font-weight: 600 !important;
+}
+
+/* 2. 사진 선택 버튼 - 딸기 우유 핑크 */
+#create label.upload {
+    border-radius: 16px !important;
+    font-weight: 600 !important;
+}
+
+#create label.upload:has(#photos) {
+    background: #FCE1E9 !important;
+    color: #96566C !important;
+}
+
+/* 3. 음악 선택 버튼 - 크림 옐로우 */
+#create label.upload:has(#music) {
+    background: #F9EACB !important;
+    color: #80643E !important;
+}
+
+/* 4. 음성 녹음 버튼 - 라벤더 */
+#recordButton {
+    background: #E9DDF5 !important;
+    color: #70588A !important;
+    border: 1px solid #D5C3E8 !important;
+    border-radius: 16px !important;
+}
+
+/* 5. 기억 저장 버튼 - 진한 핑크 */
+#create .full-button:not(#recordButton) {
+    background: #F5C6D5 !important;
+    color: #704454 !important;
+    border: none !important;
+    border-radius: 16px !important;
+}
+
+/* 6. 멤버십 1일권 - 핑크 */
+.plans .plan:nth-child(1) {
+    background: #FCE7ED !important;
+    color: #89566A !important;
+}
+
+/* 7. 멤버십 1주일권 - 라벤더 */
+.plans .plan:nth-child(2) {
+    background: #F0E8F8 !important;
+    color: #705B83 !important;
+}
+
+/* 8. 멤버십 1개월권 - 피치 */
+.plans .plan:nth-child(3) {
+    background: #FBEBDD !important;
+    color: #916B50 !important;
+}
+
+/* 9. 선택한 멤버십 */
+.plans .plan.selected {
+    border: 2px solid #D88DA5 !important;
+    background: #F9DCE5 !important;
+}
+
+/* 10. 멤버십 선택 버튼 */
+#plans button {
+    background: #E8B5C5 !important;
+    color: #704454 !important;
+    border: none !important;
+    border-radius: 16px !important;
+}</style>
 </head>
 
 <body>
