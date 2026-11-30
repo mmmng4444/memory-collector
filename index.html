@@ -698,26 +698,15 @@ body {
 }
 
 
-/* 별 실타래 장식 */
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
+/* 빈티지 스크랩북 배경 */
+body {
+  background-color: #f8f1e8 !important;
 
-    opacity: 0.7;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 620 620'%3E%3Crect width='620' height='620' fill='%23f8f1e8'/%3E%3Cpath d='M0 130 Q100 90 180 150 T350 120 T620 160 M0 350 Q120 300 220 370 T450 330 T620 380 M40 500 Q130 450 230 520 T430 480 T620 530' fill='none' stroke='%23c9bda9' stroke-opacity='.3' stroke-width='3'/%3E%3Cpath d='M10 70 Q80 10 120 90 T230 80 M300 30 Q360 100 420 50 T590 100 M20 270 Q90 210 150 280 T280 250 M350 260 Q420 200 470 280 T620 250 M100 580 Q160 510 220 570 T340 560' fill='none' stroke='%23d58b9b' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M20 200 Q70 140 110 210 T200 190 M260 420 Q320 350 370 430 T490 400 M430 150 Q480 100 530 170 T610 150' fill='none' stroke='%2387a8c8' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='90,45 98,65 120,65 103,79 110,101 90,87 71,101 77,79 60,65 82,65' fill='%23f2c94c' stroke='%23fff' stroke-width='2'/%3E%3Cpolygon points='280,115 290,137 314,139 296,155 301,179 280,166 259,179 264,155 246,139 270,137' fill='%23e58ba8' stroke='%23fff' stroke-width='2'/%3E%3Cpolygon points='490,65 499,85 520,86 504,101 508,123 490,111 470,123 475,101 459,86 481,85' fill='%237da6d8' stroke='%23fff' stroke-width='2'/%3E%3Cpolygon points='160,300 170,322 193,323 176,339 181,361 160,349 140,361 145,339 128,323 151,322' fill='%2395b98c' stroke='%23fff' stroke-width='2'/%3E%3Cpolygon points='410,330 419,351 442,353 425,369 430,391 410,378 390,391 395,369 378,353 401,351' fill='%23f1b46b' stroke='%23fff' stroke-width='2'/%3E%3Cpolygon points='540,450 550,470 573,472 556,488 561,510 540,497 520,510 525,488 508,472 531,470' fill='%23d98cae' stroke='%23fff' stroke-width='2'/%3E%3Cpolygon points='70,480 79,500 102,502 85,518 90,540 70,527 50,540 55,518 38,502 61,500' fill='%237fa9c9' stroke='%23fff' stroke-width='2'/%3E%3Cpolygon points='350,550 359,570 382,572 365,588 370,610 350,597 330,610 335,588 318,572 341,570' fill='%23e7b9c6' stroke='%23fff' stroke-width='2'/%3E%3Ccircle cx='220' cy='70' r='5' fill='%23e58ba8'/%3E%3Ccircle cx='390' cy='190' r='6' fill='%23f2c94c'/%3E%3Ccircle cx='120' cy='400' r='5' fill='%2387a8c8'/%3E%3Ccircle cx='570' cy='300' r='6' fill='%2395b98c'/%3E%3Ccircle cx='260' cy='500' r='5' fill='%23e58ba8'/%3E%3C/svg%3E") !important;
 
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 420'%3E%3Cg fill='none' stroke='%23c9a8c9' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='2 8'%3E%3Cpath d='M12 92 C72 22 104 150 166 100 S258 44 310 100 S370 152 410 72'/%3E%3Cpath d='M10 315 C74 250 125 370 190 310 S290 245 345 308 S385 360 414 320'/%3E%3C/g%3E%3Cg fill='%23e4a9bd'%3E%3Cpath d='M70 48 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z'/%3E%3Cpath d='M300 110 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z'/%3E%3Cpath d='M180 290 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z'/%3E%3C/g%3E%3Cg fill='%23b7c9d8'%3E%3Cpath d='M210 80 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z'/%3E%3Cpath d='M370 270 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z'/%3E%3C/g%3E%3Cg fill='%23d5b9a7'%3E%3Ccircle cx='120' cy='190' r='3'/%3E%3Ccircle cx='340' cy='200' r='3'/%3E%3Ccircle cx='40' cy='350' r='2'/%3E%3Ccircle cx='250' cy='370' r='2'/%3E%3C/g%3E%3C/svg%3E");
-
-    background-repeat: repeat;
-    background-size: 420px 420px;
-}
-
-
-/* 기존 딸기, 하트, 꽃 장식 제거 */
-.hero::after {
-    content: none !important;
+  background-repeat: repeat !important;
+  background-size: 620px 620px !important;
+  background-attachment: fixed;
 }
 </style>
 </head>
