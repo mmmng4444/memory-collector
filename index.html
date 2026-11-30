@@ -794,6 +794,222 @@ body::before {
     background-image: none !important;
     color: #FFFFFF !important;
 }
+  /* =====================================
+   MOA VINTAGE BLUE KITSCH
+===================================== */
+
+/* 상단 메뉴 */
+header {
+    background: #DCEBFA !important;
+    border-bottom: 2px solid #A9C7E5 !important;
+}
+
+.logo {
+    color: #547FAE !important;
+}
+
+nav a {
+    background: #FFF9ED !important;
+    color: #547FAE !important;
+    border: 1px solid #B5CFE8 !important;
+    border-radius: 25px !important;
+    padding: 9px 16px !important;
+}
+
+/* 메인 종이 카드 */
+.hero {
+    position: relative !important;
+    background: #FFF9ED !important;
+    color: #5D6570 !important;
+    border: 3px dashed #83A9D2 !important;
+    border-radius: 34px !important;
+    padding: 48px 22px 35px !important;
+    margin: 20px !important;
+    box-shadow: 0 8px 25px rgba(80,110,150,0.10) !important;
+    overflow: hidden;
+}
+
+/* 오른쪽 상단 꽃다발 */
+.hero::before {
+    content: "💐" !important;
+    position: absolute;
+    right: 30px;
+    top: 20px;
+    font-size: 43px;
+}
+
+/* 영문 문구 */
+.hero small {
+    color: #7599BF !important;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+/* 메인 제목 */
+.hero h1 {
+    color: #527DAA !important;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+/* 설명 */
+.hero p {
+    color: #77746C !important;
+    line-height: 1.9;
+}
+
+/* 기억 만들기 버튼 */
+.hero .button {
+    background: #DCEBFA !important;
+    background-image: none !important;
+    color: #456F9C !important;
+    border: 2px solid #83A9D2 !important;
+    border-radius: 30px !important;
+    padding: 14px 30px !important;
+    font-weight: bold !important;
+    box-shadow: 0 4px 0 #B5CDE5 !important;
+}
+
+.hero .button:hover {
+    background: #C5DCF3 !important;
+}
+
+/* =====================================
+   POLAROID PHOTO DESIGN
+===================================== */
+
+.hero-polaroids {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 17px;
+    width: min(650px, 100%);
+    margin: 38px auto 10px;
+    padding: 12px 5px;
+}
+
+/* 폴라로이드 프레임 */
+.polaroid {
+    position: relative;
+    flex: 1;
+    max-width: 185px;
+    background: #FFFEF8;
+    padding: 10px 10px 36px;
+    border: 1px solid #E3DACA;
+    box-shadow: 0 5px 12px rgba(80,80,80,0.13);
+}
+
+/* 사진 */
+.polaroid img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* 사진 아래 글씨 */
+.polaroid figcaption {
+    position: absolute;
+    bottom: 9px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #716C61;
+    font-family: Georgia, serif;
+    font-size: 13px;
+}
+
+/* 사진 기울기 */
+.polaroid:nth-child(1) {
+    transform: rotate(-7deg) translateY(8px);
+}
+
+.polaroid:nth-child(2) {
+    transform: rotate(2deg);
+}
+
+.polaroid:nth-child(3) {
+    transform: rotate(7deg) translateY(8px);
+}
+
+/* 마스킹테이프 */
+.polaroid::before {
+    content: "";
+    position: absolute;
+    width: 75px;
+    height: 23px;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-5deg);
+    z-index: 2;
+    opacity: 0.9;
+}
+
+/* 블루 테이프 */
+.polaroid:nth-child(1)::before {
+    background: repeating-linear-gradient(
+        45deg,
+        #B7D2ED 0px,
+        #B7D2ED 7px,
+        #E9F2FA 7px,
+        #E9F2FA 14px
+    );
+}
+
+/* 옐로 테이프 */
+.polaroid:nth-child(2)::before {
+    background: repeating-linear-gradient(
+        45deg,
+        #F5D77F 0px,
+        #F5D77F 7px,
+        #FFF2C8 7px,
+        #FFF2C8 14px
+    );
+}
+
+/* 라벤더 테이프 */
+.polaroid:nth-child(3)::before {
+    background: repeating-linear-gradient(
+        45deg,
+        #D4C4EA 0px,
+        #D4C4EA 7px,
+        #F1EAF8 7px,
+        #F1EAF8 14px
+    );
+}
+
+/* 모바일 화면 */
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 42px 12px 28px !important;
+        margin: 12px !important;
+    }
+
+    .hero-polaroids {
+        gap: 8px;
+        margin-top: 30px;
+    }
+
+    .polaroid {
+        padding: 7px 7px 29px;
+    }
+
+    .polaroid figcaption {
+        font-size: 10px;
+    }
+
+    .polaroid::before {
+        width: 50px;
+        height: 17px;
+    }
+
+    .hero::before {
+        font-size: 30px;
+        right: 12px;
+        top: 12px;
+    }
+}
 </style>
 </head>
 
