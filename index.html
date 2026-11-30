@@ -1076,6 +1076,25 @@ nav a {
     min-width: 0 !important;
     display: block;
 }
+  /* MOA 메인 카드 자연스러운 장식 */
+.hero {
+    border: 1px solid rgba(131, 169, 210, 0.45) !important;
+    box-shadow:
+        0 8px 24px rgba(80, 110, 150, 0.07),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.55) !important;
+}
+
+/* 오른쪽 상단 작은 꽃 장식 */
+.hero::before {
+    content: "✿" !important;
+    font-family: Georgia, serif !important;
+    font-size: 24px !important;
+    color: #D8A7B8 !important;
+    opacity: 0.65 !important;
+    right: 28px !important;
+    top: 20px !important;
+    transform: rotate(-12deg) !important;
+}
 </style>
   <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
 </head>
