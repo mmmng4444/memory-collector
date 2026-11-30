@@ -592,6 +592,73 @@ body {
 #plans h2 {
   color: #51486D !important;
 }
+  /* 다꾸 감성 장식 아이콘 */
+.hero-doodles {
+    position: relative;
+    width: min(390px, 90%);
+    height: 110px;
+    margin: 20px auto 0;
+}
+
+.hero-doodles .doodle {
+    position: absolute;
+    display: block;
+    line-height: 1;
+}
+
+/* 빈티지 단추 */
+.button-doodle {
+    left: 5%;
+    top: 25px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #E9A9C0;
+    border: 3px dotted #C982A2;
+    transform: rotate(-18deg);
+}
+
+/* 별 */
+.star-doodle {
+    left: 25%;
+    top: 5px;
+    font-size: 30px;
+    color: #D9B46F;
+    transform: rotate(15deg);
+}
+
+/* 리본 */
+.ribbon-doodle {
+    left: 45%;
+    top: 35px;
+    font-size: 30px;
+    transform: rotate(12deg);
+}
+
+/* 무지개 */
+.rainbow-doodle {
+    right: 17%;
+    top: 0;
+    font-size: 32px;
+    transform: rotate(-12deg);
+}
+
+/* 하트 */
+.heart-doodle {
+    right: 2%;
+    top: 42px;
+    font-size: 32px;
+    color: #D88EAB;
+    transform: rotate(16deg);
+}
+
+/* 꽃 */
+.flower-doodle {
+    left: 68%;
+    top: 65px;
+    font-size: 24px;
+    color: #A9BCA9;
+}
 </style>
 </head>
 
@@ -615,6 +682,14 @@ body {
   <a href="#create">
     <button class="button">기억 만들기 →</button>
   </a>
+  <div class="hero-doodles" aria-hidden="true">
+  <span class="star-doodle">✦</span>
+  <span class="rainbow-doodle">🌈</span>
+  <span class="heart-doodle">♡</span>
+  <span class="flower-doodle">✿</span>
+  <span class="ribbon-doodle">🎀</span>
+  <span class="button-doodle">🧵</span>
+</div>
 </div>
 
 <section id="create">
