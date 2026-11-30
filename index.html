@@ -224,6 +224,145 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+  /* 🎀 MOA PINK DIARY 🎀 */
+
+body {
+  background-color: #fff7fa;
+  background-image: radial-gradient(#f9d6e3 1px, transparent 1px);
+  background-size: 22px 22px;
+  color: #674956;
+}
+
+/* 상단 메뉴 */
+header {
+  background: #fffafd;
+  border-bottom: 2px solid #f8d6e4;
+  padding: 20px;
+}
+
+/* MOA 로고 */
+.logo {
+  color: #e58aaa;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  letter-spacing: 2px;
+}
+
+/* 메뉴 버튼 */
+nav a {
+  color: #b96f8c;
+  text-decoration: none;
+  background: #ffeaf2;
+  border: 1px solid #f5c7d9;
+  border-radius: 20px;
+  padding: 9px 14px;
+  margin: 3px;
+}
+
+/* 메인 화면 */
+.hero {
+  background: linear-gradient(
+    135deg,
+    #fff0f5,
+    #fff8e9,
+    #fceaff
+  );
+  border: 2px dashed #edb3ca;
+  border-radius: 28px;
+  padding: 40px 20px;
+  margin: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 리본 */
+.hero::before {
+  content: "🎀";
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  font-size: 38px;
+}
+
+/* 딸기 스티커 */
+.hero::after {
+  content: "🍓 ♡ ✿ ♡";
+  display: block;
+  margin-top: 20px;
+  color: #e99ab6;
+  font-size: 24px;
+  letter-spacing: 8px;
+}
+
+/* 제목 */
+.hero h1 {
+  color: #d77e9e;
+  font-family: Georgia, serif;
+  line-height: 1.5;
+}
+
+/* 요금제 카드 */
+.plans > * {
+  background: #fffafd;
+  border: 2px solid #f5d0df;
+  border-radius: 22px;
+  padding: 20px;
+  box-shadow: 0 5px 15px #edcbd855;
+}
+
+/* 기억 카드 */
+.memory-item {
+  background: #fffafd;
+  border: 1px solid #f3cbdc;
+  border-radius: 20px;
+  padding: 18px;
+  margin: 12px 0;
+  box-shadow: 0 4px 12px #eac5d533;
+}
+
+/* 입력창 */
+input,
+textarea,
+select {
+  background: #fffafd;
+  border: 1.5px solid #efc2d4;
+  border-radius: 14px;
+  padding: 12px;
+  color: #674956;
+}
+
+/* 버튼 */
+button {
+  background: linear-gradient(
+    135deg,
+    #f5b8ce,
+    #eaa3c1
+  );
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px #e9b4c955;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #df8eae;
+  transform: translateY(-2px);
+}
+
+/* 아이패드 및 휴대폰 */
+@media (max-width: 600px) {
+  .hero {
+    padding: 30px 15px;
+    margin: 12px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+}
 </style>
 </head>
 
