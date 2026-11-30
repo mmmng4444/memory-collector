@@ -650,6 +650,75 @@ body {
     font-size: 24px;
     color: #A9BCA9;
 }
+  /* =================================
+   MOA - 구겨진 종이 & 별 실타래 배경
+================================= */
+
+/* 전체 종이 배경 */
+body {
+    position: relative;
+    isolation: isolate;
+    min-height: 100vh;
+
+    background-color: #f8f4ee;
+
+    /* 구겨진 종이의 음영과 주름 */
+    background-image:
+        radial-gradient(
+            ellipse at 15% 20%,
+            rgba(255,255,255,0.9),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 85% 30%,
+            rgba(211,190,183,0.18),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 60% 85%,
+            rgba(255,255,255,0.8),
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            transparent 47%,
+            rgba(160,140,130,0.08) 49%,
+            rgba(255,255,255,0.5) 50%,
+            transparent 53%
+        ),
+        linear-gradient(
+            35deg,
+            transparent 45%,
+            rgba(160,140,130,0.07) 47%,
+            rgba(255,255,255,0.5) 48%,
+            transparent 51%
+        );
+
+    background-attachment: fixed;
+}
+
+
+/* 별 실타래 장식 */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    opacity: 0.7;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 420'%3E%3Cg fill='none' stroke='%23c9a8c9' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='2 8'%3E%3Cpath d='M12 92 C72 22 104 150 166 100 S258 44 310 100 S370 152 410 72'/%3E%3Cpath d='M10 315 C74 250 125 370 190 310 S290 245 345 308 S385 360 414 320'/%3E%3C/g%3E%3Cg fill='%23e4a9bd'%3E%3Cpath d='M70 48 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z'/%3E%3Cpath d='M300 110 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z'/%3E%3Cpath d='M180 290 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z'/%3E%3C/g%3E%3Cg fill='%23b7c9d8'%3E%3Cpath d='M210 80 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z'/%3E%3Cpath d='M370 270 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z'/%3E%3C/g%3E%3Cg fill='%23d5b9a7'%3E%3Ccircle cx='120' cy='190' r='3'/%3E%3Ccircle cx='340' cy='200' r='3'/%3E%3Ccircle cx='40' cy='350' r='2'/%3E%3Ccircle cx='250' cy='370' r='2'/%3E%3C/g%3E%3C/svg%3E");
+
+    background-repeat: repeat;
+    background-size: 420px 420px;
+}
+
+
+/* 기존 딸기, 하트, 꽃 장식 제거 */
+.hero::after {
+    content: none !important;
+}
 </style>
 </head>
 
