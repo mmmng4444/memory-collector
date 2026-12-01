@@ -1450,67 +1450,347 @@ body {
 </div>
 </div>
 
+<style>
+#create {
+  padding: 75px 20px 90px;
+}
+
+#create .create-inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+#create .section-title {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+#create .section-title h2 {
+  color: #829b9a;
+  font-size: 29px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+#create .section-title p {
+  color: #99948d;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+#create .eyebrow {
+  letter-spacing: 3px;
+  font-size: 10px;
+  color: #aaa69d;
+  margin-bottom: 13px;
+}
+
+#create .memory-card {
+  background: rgba(255,253,248,0.88);
+  border: 1px solid #eee8de;
+  border-radius: 25px;
+  padding: 35px;
+  box-shadow: 0 12px 35px rgba(100,90,75,0.06);
+}
+
+#create .memory-field {
+  margin-bottom: 30px;
+}
+
+#create .field-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 13px;
+}
+
+#create .field-heading span {
+  color: #91aaa7;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+#create .field-heading h3 {
+  font-size: 15px;
+  font-weight: 400;
+  color: #77766f;
+  margin: 0;
+}
+
+#create .memory-input,
+#create textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #e8e3da;
+  border-radius: 13px;
+  background: #fffefa;
+  padding: 16px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #77766f;
+  outline: none;
+}
+
+#create .memory-input:focus,
+#create textarea:focus {
+  border-color: #a6b9b5;
+}
+
+#create .memory-upload {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: #f2f4f0;
+  border: 1px solid #e6e9e2;
+  border-radius: 15px;
+  cursor: pointer;
+  position: relative;
+}
+
+#create .music-upload {
+  background: #f5f2e9;
+  border-color: #ebe6d9;
+}
+
+#create .upload-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #91a6a1;
+  font-size: 22px;
+}
+
+#create .upload-copy strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  color: #77766f;
+  margin-bottom: 5px;
+}
+
+#create .upload-copy small {
+  font-size: 11px;
+  color: #aaa49a;
+}
+
+#create .memory-upload input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+#create .memory-preview {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  gap: 12px;
+  margin-top: 15px;
+}
+
+#create .memory-preview:empty {
+  display: none;
+}
+
+#create .memory-preview img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+#create #musicPreview audio,
+#create #voicePreview audio {
+  width: 100%;
+  margin-top: 15px;
+}
+
+#create .memory-record {
+  width: 100%;
+  padding: 17px;
+  border: 1px solid #dce5e5;
+  border-radius: 14px;
+  background: #e9f0f0;
+  color: #718d8c;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#create #recordStatus {
+  text-align: center;
+  color: #91aaa7;
+  font-size: 12px;
+  margin: 12px 0;
+}
+
+#create textarea {
+  min-height: 150px;
+  resize: vertical;
+  line-height: 1.9;
+}
+
+#create .memory-save {
+  width: 100%;
+  margin-top: 12px;
+  padding: 19px;
+  border: none;
+  border-radius: 30px;
+  background: #8da6a5;
+  color: white;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#create .memory-save:hover {
+  background: #778f8e;
+}
+
+#create #memories {
+  margin-top: 35px;
+}
+
+@media (max-width: 600px) {
+  #create .memory-card {
+    padding: 23px 18px;
+  }
+
+  #create .section-title h2 {
+    font-size: 25px;
+  }
+}
+</style>
+
 <section id="create">
 
-  <div class="section-title">
-    <h2>Your Memories</h2>
-    <p>당신의 소중한 이야기를 남겨보세요.</p>
+  <div class="create-inner">
+
+    <div class="section-title">
+      <div class="eyebrow">KEEP YOUR MOMENTS</div>
+      <h2>Your Memories</h2>
+      <p>당신의 소중한 이야기를 오래도록 간직해 보세요.</p>
+    </div>
+
+    <div class="card memory-card">
+
+      <div class="memory-field">
+        <div class="field-heading">
+          <span>01</span>
+          <h3>기억의 제목</h3>
+        </div>
+
+        <input
+          class="memory-input"
+          id="title"
+          placeholder="예: 우리가 처음 만난 날"
+        >
+      </div>
+
+
+      <div class="memory-field">
+        <div class="field-heading">
+          <span>02</span>
+          <h3>사진 남기기</h3>
+        </div>
+
+        <label class="upload memory-upload">
+          <span class="upload-icon">＋</span>
+          <span class="upload-copy">
+            <strong>사진 선택하기</strong>
+            <small>소중한 순간을 사진으로 남겨보세요.</small>
+          </span>
+
+          <input
+            type="file"
+            id="photos"
+            accept="image/*"
+            multiple
+          >
+        </label>
+
+        <div class="preview memory-preview" id="photoPreview"></div>
+      </div>
+
+
+      <div class="memory-field">
+        <div class="field-heading">
+          <span>03</span>
+          <h3>음악 남기기</h3>
+        </div>
+
+        <label class="upload memory-upload music-upload">
+          <span class="upload-icon">♪</span>
+          <span class="upload-copy">
+            <strong>음악 파일 선택하기</strong>
+            <small>그날의 분위기를 음악으로 기억해요.</small>
+          </span>
+
+          <input
+            type="file"
+            id="music"
+            accept="audio/*"
+          >
+        </label>
+
+        <div id="musicPreview"></div>
+      </div>
+
+
+      <div class="memory-field">
+        <div class="field-heading">
+          <span>04</span>
+          <h3>음성 메시지</h3>
+        </div>
+
+        <button
+          class="full-button memory-record"
+          type="button"
+          id="recordButton"
+          onclick="recordVoice()"
+        >
+          녹음 시작하기
+        </button>
+
+        <p id="recordStatus">
+          목소리로 마음을 전해보세요.
+        </p>
+
+        <div id="voicePreview"></div>
+      </div>
+
+
+      <div class="memory-field">
+        <div class="field-heading">
+          <span>05</span>
+          <h3>마음을 담은 메시지</h3>
+        </div>
+
+        <textarea
+          id="message"
+          placeholder="오늘의 기억과 마음을 자유롭게 적어주세요."
+        ></textarea>
+      </div>
+
+
+      <button
+        class="full-button memory-save"
+        type="button"
+        onclick="saveMemory()"
+      >
+        나의 기억 저장하기
+      </button>
+
+    </div>
+
+    <div id="memories"></div>
+
   </div>
-
-  <div class="card">
-
-    <h3>01. 기억의 제목</h3>
-
-    <input id="title"
-    placeholder="예: 우리가 처음 만난 날">
-
-    <h3>02. 사진 남기기</h3>
-
-    <label class="upload">
-      📷 사진 선택하기
-      <input type="file" id="photos"
-      accept="image/*" multiple>
-    </label>
-
-    <div class="preview" id="photoPreview"></div>
-
-    <h3>03. 음악 남기기</h3>
-
-    <label class="upload">
-      🎵 음악 파일 선택하기
-      <input type="file" id="music"
-      accept="audio/*">
-    </label>
-
-    <div id="musicPreview"></div>
-
-    <h3>04. 음성 메시지</h3>
-
-    <button class="full-button"
-    id="recordButton" onclick="recordVoice()">
-      🎙 녹음 시작하기
-    </button>
-
-    <p id="recordStatus"
-    style="text-align:center;color:#94887c">
-      목소리로 마음을 전해보세요.
-    </p>
-
-    <div id="voicePreview"></div>
-
-    <h3>05. 마음을 담은 메시지</h3>
-
-    <textarea id="message"
-    placeholder="오늘의 기억과 마음을 자유롭게 적어주세요."></textarea>
-
-    <button class="full-button"
-    onclick="saveMemory()">
-      나의 기억 저장하기
-    </button>
-
-  </div>
-
-  <div id="memories"></div>
 
 </section>
 
