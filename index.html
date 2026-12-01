@@ -1095,6 +1095,290 @@ nav a {
     top: 20px !important;
     transform: rotate(-12deg) !important;
 }
+  /* =====================================
+   MOA NEW COLOR CONCEPT
+   Vintage Blue Gray & Sage Green
+===================================== */
+
+:root {
+    --moa-ivory: #F5F3EB;
+    --moa-paper: #FAF9F3;
+    --moa-blue: #879AA3;
+    --moa-blue-light: #DCE4E5;
+    --moa-blue-deep: #637B85;
+    --moa-sage: #A8B19C;
+    --moa-sage-light: #E5E9E0;
+    --moa-charcoal: #464F50;
+    --moa-muted: #7D8580;
+    --moa-border: #D2D8D1;
+    --moa-gold: #C8BD94;
+}
+
+/* 전체 배경 */
+body {
+    background: var(--moa-ivory) !important;
+    background-image: none !important;
+    color: var(--moa-charcoal) !important;
+}
+
+/* 기존 별 장식 제거 */
+body::before {
+    display: none !important;
+}
+
+/* 상단 메뉴 */
+header {
+    background: #E1E6E3 !important;
+    border-bottom: 1px solid #CCD5D1 !important;
+}
+
+/* 로고 */
+.logo {
+    color: #536B72 !important;
+}
+
+/* 메뉴 버튼 */
+nav a {
+    background: #F6F4EC !important;
+    color: #586E73 !important;
+    border: 1px solid #C5D0CC !important;
+    border-radius: 24px !important;
+}
+
+/* 메인 화면 */
+.hero {
+    background: #DDE4E3 !important;
+    color: var(--moa-charcoal) !important;
+    border: 1px solid #C6D0CE !important;
+    border-radius: 30px !important;
+    box-shadow: 0 8px 25px rgba(65,80,80,0.08) !important;
+}
+
+/* 오른쪽 상단 장식 제거 */
+.hero::before {
+    content: none !important;
+    display: none !important;
+}
+
+/* 영문 문구 */
+.hero small {
+    color: #71888C !important;
+}
+
+/* 메인 제목 */
+.hero h1 {
+    color: #596F79 !important;
+}
+
+/* 설명 문구 */
+.hero p {
+    color: #737D79 !important;
+}
+
+/* 기억 만들기 버튼 */
+.hero .button {
+    background: #8FA3A6 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #809699 !important;
+    box-shadow: none !important;
+}
+
+/* 폴라로이드 */
+.polaroid {
+    background: #F8F6EE !important;
+    border: 1px solid #D7D9D0 !important;
+    box-shadow: 0 5px 12px rgba(60,70,65,0.12) !important;
+}
+
+/* 폴라로이드 글씨 */
+.polaroid figcaption {
+    color: #65736F !important;
+}
+
+/* 첫 번째 테이프 - 블루그레이 */
+.polaroid:nth-child(1)::before {
+    background: repeating-linear-gradient(
+        45deg,
+        #A9BBC0 0px,
+        #A9BBC0 7px,
+        #E8EEEC 7px,
+        #E8EEEC 14px
+    ) !important;
+}
+
+/* 두 번째 테이프 - 세이지 */
+.polaroid:nth-child(2)::before {
+    background: repeating-linear-gradient(
+        45deg,
+        #B1B99F 0px,
+        #B1B99F 7px,
+        #E9ECE1 7px,
+        #E9ECE1 14px
+    ) !important;
+}
+
+/* 세 번째 테이프 - 빈티지 옐로우 */
+.polaroid:nth-child(3)::before {
+    background: repeating-linear-gradient(
+        45deg,
+        #D1C69D 0px,
+        #D1C69D 7px,
+        #F2EDDC 7px,
+        #F2EDDC 14px
+    ) !important;
+}
+
+/* 기억 만들기 영역 */
+#create {
+    background: #E7EAE2 !important;
+    border-radius: 26px !important;
+}
+
+/* 기억 입력 카드 */
+#create .card {
+    background: #F8F7F0 !important;
+    border: 1px solid #D7DCD1 !important;
+    border-radius: 20px !important;
+    box-shadow: 0 5px 20px rgba(60,70,65,0.05) !important;
+}
+
+/* 입력 항목 제목 */
+#create h3,
+#create label {
+    color: #637B73 !important;
+}
+
+/* 입력창 */
+#create input:not([type="file"]),
+#create textarea {
+    background: #FDFCF7 !important;
+    color: #465452 !important;
+    border: 1px solid #D1D9CE !important;
+    border-radius: 13px !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* 입력창 안내 문구 */
+#create input::placeholder,
+#create textarea::placeholder {
+    color: #A1A79D !important;
+}
+
+/* 사진 선택 버튼 */
+#create label.upload:has(#photos) {
+    background: #DCE5E5 !important;
+    color: #5E777D !important;
+    border: 1px solid #C7D3D2 !important;
+}
+
+/* 음악 선택 버튼 */
+#create label.upload:has(#music) {
+    background: #E9E8D9 !important;
+    color: #777B60 !important;
+    border: 1px solid #D8D9C6 !important;
+}
+
+/* 음성 녹음 버튼 */
+#recordButton {
+    background: #DCE4E5 !important;
+    background-image: none !important;
+    color: #526D75 !important;
+    border: 1px solid #B9C9CA !important;
+    box-shadow: none !important;
+}
+
+/* 녹음 버튼 클릭 */
+#recordButton:active {
+    background: #879DA1 !important;
+    color: white !important;
+}
+
+/* 기억 저장 버튼 */
+#create .full-button:not(#recordButton) {
+    background: #A7B19D !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 14px !important;
+    box-shadow: none !important;
+}
+
+/* 멤버십 영역 */
+#plans {
+    background: #E3E8E1 !important;
+    border-radius: 28px !important;
+    box-shadow: 0 8px 25px rgba(60,70,65,0.06) !important;
+}
+
+/* 멤버십 제목 */
+#plans h2 {
+    color: #596E70 !important;
+}
+
+/* 멤버십 카드 */
+.plans .plan {
+    background: #F8F7F0 !important;
+    border: 1px solid #D0D8CE !important;
+    border-radius: 18px !important;
+    color: #53645F !important;
+    box-shadow: none !important;
+}
+
+/* 1일권 */
+.plans .plan:nth-child(1) {
+    background: #E7ECEB !important;
+}
+
+/* 1주일권 */
+.plans .plan:nth-child(2) {
+    background: #E7EBDD !important;
+}
+
+/* 1개월권 */
+.plans .plan:nth-child(3) {
+    background: #F0EBDD !important;
+}
+
+/* 선택한 이용권 */
+.plans .plan.selected {
+    border: 2px solid #849A8D !important;
+    background: #DCE6DB !important;
+}
+
+/* 이용권 선택 버튼 */
+#plans > button {
+    background: #778C88 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 12px !important;
+    box-shadow: none !important;
+}
+
+/* 저장된 기억 */
+.memory-item {
+    background: #F8F7F0 !important;
+    border: 1px solid #D3DAD0 !important;
+    color: #4E5D59 !important;
+    border-radius: 17px !important;
+    box-shadow: 0 4px 15px rgba(60,70,65,0.05) !important;
+}
+
+/* 하단 */
+footer {
+    background: #71858A !important;
+    color: #F5F3EB !important;
+}
+
+/* 하단 로고 */
+footer .logo {
+    color: #F5F3EB !important;
+}
+
+/* 전체 버튼 */
+button {
+    transition: background 0.2s ease !important;
+}
 </style>
   <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
 </head>
