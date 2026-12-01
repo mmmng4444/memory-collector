@@ -1724,19 +1724,7 @@ body {
           <h3>음악 남기기</h3>
         </div>
 
-        <label class="upload memory-upload music-upload">
-          <span class="upload-icon">♪</span>
-          <span class="upload-copy">
-            <strong>음악 파일 선택하기</strong>
-            <small>그날의 분위기를 음악으로 기억해요.</small>
-          </span>
-
-          <input
-            type="file"
-            id="music"
-            accept="audio/*"
-          >
-        </label>
+     
         <div class="memory-field" style="margin-top:15px;">
   <input
     class="memory-input"
@@ -1917,18 +1905,7 @@ document.getElementById("photos").onchange = function() {
   });
 };
 
-document.getElementById("music").onchange = function() {
-  const preview = document.getElementById("musicPreview");
-  preview.innerHTML = "";
 
-  if(this.files[0]) {
-    const audio = document.createElement("audio");
-    audio.controls = true;
-    audio.src = URL.createObjectURL(this.files[0]);
-    audio.style.width = "100%";
-    preview.appendChild(audio);
-  }
-};
 
 async function recordVoice() {
 
