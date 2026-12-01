@@ -1737,6 +1737,60 @@ body {
             accept="audio/*"
           >
         </label>
+        <div class="memory-field" style="margin-top:15px;">
+  <input
+    class="memory-input"
+    type="url"
+    id="musicUrl"
+    placeholder="유튜브 음악 링크를 붙여넣어 주세요."
+  >
+  <small style="display:block; margin-top:8px; color:#aaa49a;">
+    YouTube 링크를 입력하면 음악을 함께 간직할 수 있어요.
+  </small>
+</div>
+<div class="memory-field" style="margin-top:15px;">
+
+  <div style="display:flex; gap:12px;">
+
+    <label style="flex:1;">
+      <small>시작 시간 (초)</small>
+      <input
+        id="musicStart"
+        class="memory-input"
+        type="number"
+        min="0"
+        value="0"
+      >
+    </label>
+
+    <label style="flex:1;">
+      <small>종료 시간 (초)</small>
+      <input
+        id="musicEnd"
+        class="memory-input"
+        type="number"
+        min="1"
+        value="30"
+      >
+    </label>
+
+  </div>
+
+  <button
+    type="button"
+    class="full-button"
+    onclick="openMoaYouTubeClip()"
+    style="margin-top:12px;"
+  >
+    ♫ 선택한 구간 듣기
+  </button>
+
+  <small style="display:block;margin-top:8px;">
+    설정한 시작 시간부터 유튜브 음악을 재생합니다.
+  </small>
+
+</div>
+<div id="musicLinkPreview"></div>
 
         <div id="musicPreview"></div>
       </div>
@@ -1949,7 +2003,7 @@ function saveMemory() {
 
   const title = document.getElementById("title").value;
   const message = document.getElementById("message").value;
-
+const musicUrl = document.getElementById("musicUrl").value.trim();
   if(!title) {
     alert("기억의 제목을 입력해주세요.");
     return;
@@ -1995,7 +2049,54 @@ function buyPlan() {
   );
 
 }
+function openMoaYouTubeClip() {
 
+  const url = document.getElementById("musicUrl").value.trim();
+
+  const start = Number(
+    document.getElementById("musicStart").value
+  );
+
+  const end = Number(
+    document.getElementById("musicEnd").value
+  );
+
+  let videoId = null;
+
+  try {
+    const parsed = new URL(url);
+
+    if (parsed.hostname.includes("youtu.be")) {
+      videoId = parsed.pathname.slice(1).split("/")[0];
+    } else if (parsed.hostname.includes("youtube.com")) {
+      videoId = parsed.searchParams.get("v");
+
+      if (!videoId) {
+        videoId = parsed.pathname.split("/").pop();
+      }
+    }
+  } catch(e) {}
+
+  if (!videoId) {
+    alert("유튜브 링크를 입력해주세요.");
+    return;
+  }
+
+  if (start < 0 || end <= start) {
+    alert("재생 구간을 확인해주세요.");
+    return;
+  }
+
+  const youtubeUrl =
+    "https://www.youtube.com/watch?v=" +
+    videoId +
+    "&t=" +
+    start +
+    "s";
+
+  window.open(youtubeUrl, "_blank");
+
+}
 </script>
 
 </body>
