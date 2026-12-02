@@ -3,5 +3,12 @@
   "compatibility_date": "2026-11-29",
   "assets": {
     "directory": "."
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "moa-memory",
+      "database_id": "d25bf5e2-7828-4afd-aba2-cb89c2da9a7d"
+    }
+  ]
 }
