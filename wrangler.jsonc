@@ -10,5 +10,21 @@
       "database_name": "moa-memory",
       "database_id": "d25bf5e2-7828-4afd-aba2-cb89c2da9a7d"
     }
-  ]
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "moa-memory",
+      "database_id": "d25bf5e2-7828-4afd-aba2-cb89c2da9a7d"
+    }
+  ],
+  "previews": {
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_id": "842c4aee-e3a8-405a-a00c-350cde934bf2"
+      }
+    ]
+  }
+}
 }
